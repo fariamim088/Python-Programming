@@ -1,0 +1,34 @@
+.bg{
+    position: fixed;
+    inset: 0;
+    background-image:url('https://wallpaperaccess.com/full/9508621.jpg') ;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: -1;
+    filter: blur(3px);
+}
+p{
+    color: rgb(17, 52, 168);
+    text-transform: capitalize;
+    font-size: medium;
+}
+h1{
+    color: peru;
+    text-transform: capitalize;
+    font-style: italic;
+    text-shadow: 2px 2px 3px rgb(87, 173, 216);
+
+}
+h2{
+    color: rgb(93, 4, 4);
+    text-transform: capitalize;
+    text-align: left;
+    letter-spacing: 3px;
+    font-size: 25px;
+    text-shadow: 3px 3px 4px rgb(159, 95, 95);
+}
+table{
+    table-layout: fixed;
+    border-color: blue;
+
+}

@@ -1,0 +1,23 @@
+.left{
+    background-color: bisque;
+    padding: 25px;
+
+}
+.right{
+    background-color: bisque;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.left,.right{
+    width: 100px;
+    height: 100px;
+    border: 2px solid palevioletred;
+    display: inline-block;
+    border-radius: 10px 0px;
+}
+.left:hover,.right:hover{
+    background-color: rgb(242, 150, 166);
+    font-size: 30px;
+}
